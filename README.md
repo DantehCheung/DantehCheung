@@ -49,18 +49,3 @@ I'm a operator focused on software engineering, cloud technologies, and network 
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **📦 Project 1** | maybe linux homelab | `Python` `Docker` | [View Repo](https://github.com/DantehCheung) |
-| **📱 Project 2** |  final year project campus management system (backend) | `Kotlin` `AWS` | [View Repo](https://github.com/DantehCheung/cams_backend) |
-| **🌐 Project 3** | final year project campus management system (frontend) | `JavaScript` `Networking` | [View Repo](https://github.com/DantehCheung/cams-frontend) |
-
----
-
-## 📫 Connect With Me
-
-- **GitHub:** [@DantehCheung](https://github.com/DantehCheung)
-- **LinkedIn:** [Click](www.linkedin.com/in/danteh-cheung-4911812ab)
-- **Email:** [Click](mailto:YOUR-EMAIL@example.com)
