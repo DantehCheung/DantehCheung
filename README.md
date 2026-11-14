@@ -27,7 +27,7 @@
 I'm a operator focused on software engineering, cloud technologies, and network infrastructure. I enjoy turning complex problems into clean, reliable applications.
 
 - 🌱 **Currently Learning:** Advanced software development, cloud architecture, and enterprise networking
-- 💻 **Core Interests:** Full-stack development, containerization, and cloud automation
+- 💻 **Core Interests:** Networking and Firewall Security
 - 🎯 **Current Goals:** Building practical software projects and expanding my DevOps & networking skills
 - 🚀 **Status:** Open to collaboration and new opportunities
 
