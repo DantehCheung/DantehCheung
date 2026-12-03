@@ -2,7 +2,7 @@
 
 # Hi there, I'm Danteh Cheung 👋
 
-**💻 Software Operator | ☁️ Cloud Enthusiast | 🌐 Networking**
+**💻 Software Operator | ☁️ Cloud Enthusiast | 🌐 Aspiring Network Engineer**
 
 *Building practical applications, scalable cloud infrastructure, and reliable networks.*
 
