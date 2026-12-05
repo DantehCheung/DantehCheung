@@ -33,8 +33,8 @@
 I'm **Danteh Cheung**, a final-year **Computer Science (Cyber Security)** student at **City University of Hong Kong** and a **Cisco CCNA**-certified aspiring **Network Engineer**. I enjoy turning complex routing, packet forensics, and containerized infrastructure challenges into clean, reliable systems.
 
 - 🌐 **Focus Areas:** BGP / OSPF routing, IP multicast, firewall security, and low-latency network troubleshooting
-- ☁️ **Cloud & Infra:** Docker, Docker Compose, Terraform, Ansible, and AWS networking
-- 🔎 **Hands-On Mindset:** Packet-first debugging (`tcpdump`, Wireshark), automated change validation, and reproducible labs
+- ☁️ **Cloud & Infra:** Docker, Docker Compose, Ansible, and AWS networking
+- 🔎 **Hands-On Mindset:** Network & security debugging (`tcpdump`, Wireshark), firewall hardening, and reproducible labs
 - 🚀 **Status:** Open to **Junior Network Engineer / Infrastructure** roles in Hong Kong & APAC
 
     </td>
@@ -70,7 +70,6 @@ I'm **Danteh Cheung**, a final-year **Computer Science (Cyber Security)** studen
 ### Cloud, Containers & Automation
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 
 ### Programming Languages

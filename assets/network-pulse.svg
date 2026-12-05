@@ -59,12 +59,12 @@
     <g>
       <rect x="472" y="48" width="178" height="68" rx="10" fill="#0F172A" stroke="#818CF8" stroke-width="1.6"/>
       <text x="561" y="75" text-anchor="middle" class="n-title">Cloud &amp; Containers</text>
-      <text x="561" y="96" text-anchor="middle" class="n-sub">AWS · Docker · Terraform</text>
+      <text x="561" y="96" text-anchor="middle" class="n-sub">AWS · Docker · Compose</text>
     </g>
     <g>
       <rect x="698" y="48" width="182" height="68" rx="10" fill="#0F172A" stroke="#F472B6" stroke-width="1.6"/>
       <text x="789" y="75" text-anchor="middle" class="n-title">Automation &amp; Ops</text>
-      <text x="789" y="96" text-anchor="middle" class="n-sub">Python · Ansible · PCAP</text>
+      <text x="789" y="96" text-anchor="middle" class="n-sub">Python · Ansible · Linux</text>
     </g>
 
     <!-- Bottom Heartbeat & Status with Clean Vertical Separation -->
