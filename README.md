@@ -39,9 +39,9 @@ I'm **Danteh Cheung**, a final-year **Computer Science (Cyber Security)** studen
 
     </td>
     <td align="center" valign="middle" width="46%">
-      <img src="./assets/anime-coder.gif" alt="Anime Network Engineer Night Study in Hong Kong" width="100%" />
+      <img src="./assets/anime-coder.svg" alt="Network engineer in a CityUHK hoodie with a plaid blanket across their jeans, working above rainy Victoria Harbour" width="100%" />
       <br/>
-      <sub><i>Rainy cyber-sakura night lab overlooking Victoria Harbour</i></sub>
+      <sub><i>A rainy night at the lab overlooking Victoria Harbour</i></sub>
     </td>
   </tr>
 </table>
