@@ -1,0 +1,47 @@
+<svg viewBox="0 0 900 110" width="900" height="110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Sakura Wave Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D1C"/>
+      <stop offset="50%" stop-color="#131B3A"/>
+      <stop offset="100%" stop-color="#090D1C"/>
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wavePink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="900" height="110" rx="14"/>
+    </clipPath>
+    <style>
+      .f-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; font-weight: 700; fill: #F8FAFC; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="900" height="110" fill="url(#fBg)"/>
+
+    <!-- Seamless Periodic Back Wave -->
+    <path d="M0,55 C150,25 300,85 450,55 C600,25 750,85 900,55 C1050,25 1200,85 1350,55 C1500,25 1650,85 1800,55 L1800,110 L0,110 Z" fill="url(#waveCyan)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Seamless Periodic Front Sakura Wave -->
+    <path d="M0,68 C150,94 300,42 450,68 C600,94 750,42 900,68 C1050,94 1200,42 1350,68 C1500,94 1650,42 1800,68 L1800,110 L0,110 Z" fill="url(#wavePink)">
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="6.5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Drifting Petals -->
+    <g fill="#FBCFE8">
+      <circle cx="140" cy="24" r="2.5"><animateTransform attributeName="transform" type="translate" values="0,0; 60,75" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="480" cy="18" r="2"><animateTransform attributeName="transform" type="translate" values="0,0; 70,80" dur="5.2s" begin="-2s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="22" r="2.5"><animateTransform attributeName="transform" type="translate" values="0,0; 55,75" dur="4.1s" begin="-1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <text x="450" y="56" text-anchor="middle" class="f-txt">またね！ Thanks for visiting · Built in Hong Kong</text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="108.5" rx="13.5" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>
