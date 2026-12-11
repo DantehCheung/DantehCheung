@@ -106,8 +106,8 @@
     <!-- Hero Text -->
     <text x="48" y="66" class="kicker">ダンテ・チャン // CITYUHK CS (CYBER SECURITY) · HONG KONG</text>
     <text x="48" y="122" class="title">Danteh Cheung</text>
-    <text x="48" y="162" class="sub">&gt; Network Engineer (CCNA) · Cloud &amp; Docker · Firewall Security</text>
-    <rect x="616" y="148" width="9" height="17" rx="1.5" fill="#34D399">
+    <text x="48" y="162" class="sub">&gt; Cloud &amp; Platform Engineer · AWS · Docker · Kubernetes</text>
+    <rect x="553" y="148" width="9" height="17" rx="1.5" fill="#34D399">
       <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
     </rect>
   </g>
