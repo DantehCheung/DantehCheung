@@ -41,7 +41,7 @@ I'm **Danteh Cheung**, a final-year **Computer Science (Cyber Security)** studen
 
     </td>
     <td align="center" valign="middle" width="46%">
-      <img src="./assets/anime-coder.svg" alt="Cloud and platform engineer in a CityUHK hoodie with a plaid blanket across their jeans, working above rainy Victoria Harbour" width="100%" />
+      <img src="./assets/anime-coder.svg" alt="Cloud and platform engineer in a CityUHK hoodie with a plaid blanket across their jeans, monitoring a Kubernetes GPU cluster and AWS EKS dashboard above rainy Victoria Harbour" width="100%" />
       <br/>
       <sub><i>A rainy night at the lab overlooking Victoria Harbour</i></sub>
     </td>
